@@ -1,8 +1,7 @@
-# nikolas-ximenes-profile
 # Olá, eu sou o Nikolas 👋
 
 Sou um jovem criador que se move entre tecnologia, literatura e artes visuais.
-Mantenho o [Nottan](https://github.com/nikolasximenes/Nottan), uma plataforma
+Mantenho o [Nottan], uma plataforma
 inteligente de organização e produtividade que venho construindo em público,
 com a IA VORTON AI e um modelo freemium voltado para estudantes e
 profissionais. Também sou primeiro lugar do I Concurso Literário Abrace um
